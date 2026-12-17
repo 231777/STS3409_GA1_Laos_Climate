@@ -1,4 +1,3 @@
-# STS3409-GA1-Laos-Climate
 # STS3409 Group Assignment 1: Laos Climate Statistics (MLE Portal)
 
 Interactive ShinyR dashboard for exploring long-term daily climate data in **Laos** (1948–2013) and performing Maximum Likelihood Estimation (MLE), likelihood surface visualization, Fisher Information computation, and goodness-of-fit diagnostics.
