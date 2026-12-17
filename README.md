@@ -38,6 +38,7 @@ Interactive ShinyR dashboard for exploring long-term daily climate data in **Lao
 Install all dependencies in R:
 ```r
 install.packages(c("shiny", "bslib", "plotly", "dplyr"))
+```
 
 ## How to Run Locally
 1. Clone or download this repository.
