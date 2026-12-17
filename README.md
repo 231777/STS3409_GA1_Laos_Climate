@@ -3,7 +3,7 @@
 Interactive ShinyR dashboard for exploring long-term daily climate data in **Laos** (1948–2013) and performing Maximum Likelihood Estimation (MLE), likelihood surface visualization, Fisher Information computation, and goodness-of-fit diagnostics.
 
 ## Live Application
-- **ShinyApp URL:** *(To be added upon deployment)*
+- **ShinyApp URL:** (https://ibtisamsalahudin.shinyapps.io/final_1/)
 
 ## Repository Structure
 - `Final 1.R` — Complete Shiny application (Tabs 1–4)
